@@ -1,12 +1,12 @@
-# Decisions
+# Catatan Keputusan
 
-| ID | Status | Decision and rationale |
+| ID | Status | Keputusan dan alasan |
 | --- | --- | --- |
-| D01 | Brief-approved | Use UCI hourly rental counts and reserved chronological replay. Rehearse the core demo with local assets. |
-| D02 | Brief-approved | Use a contract-first monorepo, minimal local infrastructure, and human review. Defer live APIs, Prefect, PostgreSQL, and Kubernetes unless approved. |
-| D04 | Proposed | Use local MLflow with SQLite and local artifact storage. Verify selected MLflow versions, registry/alias persistence, and Compose volume behavior first. |
-| D05 | Proposed | Adopt MAE as the primary metric and calendar-only v0 inputs. Freeze cutoffs, trigger, candidate gate, and slice safeguards after reviewing [CONTRACTS](CONTRACTS.md). Set the thresholds before tuning or measuring the promotion set. |
-| D06 | Open | Lecturer confirmation of group size and topic registration. See [TEAM](TEAM.md). |
-| D07 | Proposed | Use a single replay command for reports and label-gated retraining. Start modeling with scikit-learn on CPU and benchmark before adding dependencies. |
+| D01 | Disetujui dalam arahan proyek | Gunakan jumlah penyewaan per jam dari UCI dan sisihkan data untuk pemutaran ulang secara kronologis. Lakukan latihan demo utama dengan aset lokal. |
+| D02 | Disetujui dalam arahan proyek | Gunakan satu repositori dengan kontrak antarkomponen yang ditetapkan sejak awal, infrastruktur lokal sederhana, dan peninjauan oleh anggota tim. Tunda API eksternal langsung, Prefect, PostgreSQL, dan Kubernetes hingga ada persetujuan. |
+| D04 | Usulan | Gunakan MLflow lokal dengan SQLite dan penyimpanan artefak lokal. Periksa versi MLflow, persistensi registri dan alias, serta perilaku volume Compose terlebih dahulu. |
+| D05 | Usulan | Gunakan MAE sebagai metrik utama dan hanya fitur kalender untuk masukan v0. Tetapkan batas periode, pemicu, kriteria promosi, dan batas kinerja per segmen setelah meninjau [kontrak antarkomponen](CONTRACTS.md). Tetapkan ambang sebelum penyetelan atau pengukuran pada data evaluasi promosi. |
+| D06 | Terbuka | Tunggu konfirmasi dosen tentang ukuran kelompok dan pendaftaran topik. Lihat [pembagian tanggung jawab](TEAM.md). |
+| D07 | Usulan | Gunakan satu perintah pemutaran ulang untuk membuat laporan dan melatih ulang setelah label tersedia. Mulai dengan scikit-learn di CPU dan ukur kinerjanya sebelum menambah dependensi. |
 
-For each accepted proposal, record the approving owners, date, rationale, evidence, and any superseded entry. A proposed threshold is not a reported result.
+Untuk setiap usulan yang diterima, catat penanggung jawab yang menyetujui, tanggal, alasan, bukti, dan keputusan sebelumnya yang digantikan. Laporkan hasil pengukuran secara terpisah dari ambang yang diusulkan.

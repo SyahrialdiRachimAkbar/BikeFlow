@@ -1,18 +1,18 @@
-# Live Demo Runbook
+# Panduan Demo Langsung
 
-Source: assignment PDF p. 16. Timebox presentation and demo to 15 minutes total, then allow 5–10 minutes for Q&A. Every member speaks.
+Sesuai halaman 16 PDF tugas, presentasi dan demo berlangsung maksimal 15 menit secara keseluruhan, dilanjutkan dengan tanya jawab selama 5–10 menit. Semua anggota berbicara.
 
-## Prepare
+## Persiapan
 
-On a second teammate machine verify a clean setup and stage images, DVC files, local MLflow state and the initial champion before rehearsal. Capture the Git SHA, dataset version, v1 ID, replay batch ID, predetermined trigger/gate, and latest CI status. Benchmark retraining and have a verified video ready. Keep a recorded initial state so rehearsals can be repeated safely. Assign a speaker and operator for each handoff in [TEAM](TEAM.md).
+Verifikasi penyiapan dari awal di komputer anggota tim lain. Siapkan image Docker, berkas DVC, status MLflow lokal, dan model `champion` awal sebelum latihan. Catat SHA Git, versi dataset, ID v1, ID batch pemutaran ulang, aturan pemicu dan kriteria promosi yang telah ditetapkan, serta status CI terakhir. Ukur durasi pelatihan ulang dan siapkan rekaman yang telah diperiksa. Simpan kondisi awal agar latihan dapat diulang dengan aman. Tentukan pembicara dan operator untuk setiap serah terima sesuai [pembagian tanggung jawab](TEAM.md).
 
-## Sequence
+## Urutan demo
 
-1. Open MLflow. Show tracked runs, comparison metrics and the champion alias.
-2. Call `POST /predict` against the Docker API. Record a valid prediction and the active v1 version.
-3. Replay the reserved batch. Present drift, labeled performance, sample coverage, and the predeclared trigger result.
-4. Show that the trigger and released labels started retraining. Open the MLflow run and its challenger version.
-5. Show the predeclared gate and paired v1/v2 results. On a pass, show the alias change, restart or reload the API, and verify the new version with `GET /health`. On a failure, show the retained champion and mark the promotion step incomplete.
-6. Show green GitHub Actions for the last commit. Preserve the run URL and exact SHA.
+1. Buka MLflow. Tampilkan riwayat eksekusi, perbandingan metrik, dan alias `champion`.
+2. Panggil `POST /predict` pada API di Docker. Catat prediksi yang valid dan versi v1 yang aktif.
+3. Putar ulang batch yang telah disisihkan. Tampilkan drift, kinerja berdasarkan data berlabel, cakupan sampel, dan hasil pemicu yang telah ditetapkan.
+4. Tunjukkan bahwa aturan pemicu dan ketersediaan label memulai pelatihan ulang. Buka catatan eksekusi MLflow dan versi `challenger` yang dihasilkan.
+5. Tampilkan kriteria promosi yang telah ditetapkan dan hasil perbandingan berpasangan v1/v2. Jika lolos, tunjukkan perubahan alias, mulai ulang API atau muat ulang model, lalu verifikasi versi baru dengan `GET /health`. Jika gagal, tunjukkan `champion` yang masih aktif dan tandai tahap promosi sebagai belum selesai.
+6. Tampilkan hasil GitHub Actions yang berhasil untuk commit terakhir. Simpan URL eksekusi dan SHA yang tepat.
 
-Afterward record timestamps, run IDs, reports, before/after version checks, elapsed time and any failed steps in [STATE](STATE.md). Use the backup recording honestly if live conditions fail.
+Setelah demo, catat waktu, ID eksekusi, laporan, versi sebelum dan sesudah promosi, durasi, serta langkah yang gagal di [status proyek](STATE.md). Jika demo langsung terganggu, gunakan rekaman cadangan dan nyatakan bahwa bukti tersebut berasal dari rekaman.

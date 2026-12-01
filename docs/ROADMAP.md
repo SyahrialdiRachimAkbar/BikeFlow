@@ -1,17 +1,17 @@
-# Roadmap
+# Tahapan Pengerjaan
 
-| Milestone | Assessment time | Work and exit evidence |
+| Tahap | Waktu penilaian | Pekerjaan dan bukti penyelesaian |
 | --- | --- | --- |
-| M1 Proposal | Week 13 | Confirm topic and proposed user, human ownership, dataset/license, replay design, MAE and draft promotion gate. Deliver proposal of at most 2 pages including a pipeline diagram. |
-| M2 Progress | Week 14 | K1–K4. Version and validate data, freeze splits, track baseline and tuning runs, register aliases, and prove health/prediction from Compose. Start K5 tests and CI during this milestone. |
-| M3 Final | Week 15 | Complete K5–K7, report drift and performance, replay/retrain, measure paired v1/v2 results, demonstrate gate and active serving version, and reproduce the full setup on a second machine. Package submission and rehearsal evidence. |
+| M1 Proposal | Minggu 13 | Konfirmasi topik dan calon pengguna, pembagian tanggung jawab, dataset dan lisensi, rancangan pemutaran ulang, MAE, serta rancangan kriteria promosi. Serahkan proposal maksimal 2 halaman yang memuat diagram pipeline. |
+| M2 Progres | Minggu 14 | Selesaikan K1–K4. Beri versi dan validasi data, tetapkan pembagian data, catat eksekusi model pembanding dan penyetelan, daftarkan alias, serta buktikan endpoint kesehatan dan prediksi melalui Compose. Mulai pengujian K5 dan CI pada tahap ini. |
+| M3 Final | Minggu 15 | Selesaikan K5–K7. Laporkan drift dan kinerja, putar ulang data, latih ulang model, ukur hasil berpasangan v1/v2, demonstrasikan kriteria promosi dan versi yang aktif, serta reproduksi penyiapan dari awal di komputer kedua. Siapkan berkas pengumpulan dan bukti latihan. |
 
-## First implementation sequence
+## Urutan implementasi awal
 
-1. Confirm the approved team size, topic and owner assignments, then identify the shared GitHub repository. Open contract-review issues and verify the downloaded dataset's hash, row count, and chronological coverage before freezing K1 split boundaries.
-2. After handoffs are approved, build the baseline and tracking, add the API schema and a development fixture, and establish CI lint, test, and build gates. Owners can take these in parallel.
-3. Integrate the trained champion and prove clean Compose startup. Then add replay, reports, and gated retraining. Rehearse before attempting bonuses.
+1. Konfirmasi ukuran tim yang disetujui, topik, dan pembagian tugas, lalu tentukan repositori GitHub bersama. Buka isu untuk peninjauan kontrak dan verifikasi hash dataset, jumlah baris, serta cakupan kronologis sebelum menetapkan batas pembagian data K1.
+2. Setelah serah terima disepakati, buat model pembanding dan pelacakannya, tambahkan skema API serta data uji pengembangan, dan siapkan pemeriksaan lint, pengujian, dan build di CI. Penanggung jawab dapat mengerjakan bagian masing-masing secara paralel.
+3. Integrasikan `champion` yang telah dilatih dan buktikan bahwa Compose dapat berjalan dari awal. Tambahkan pemutaran ulang, laporan, dan pelatihan ulang berdasarkan kriteria. Lakukan latihan demo sebelum mengambil fitur bonus.
 
-## Submission checklist
+## Daftar periksa pengumpulan
 
-PDF pp. 14–16, 20: use GitHub tag/release `v1.0` before the deadline; send repo URL, technical report PDF (at most 10 pages), presentation PDF (10–15 slides), linked 5–7 minute demo video (unlisted YouTube or Google Drive), and signed role/percentage contribution sheet. One representative submits per the lecturer's instructions. Use `MLOPS_Kel<XX>_<JudulSingkat>_<Jenis>.pdf` for the PDFs. Late penalty is 10 points/day up to 3 days, then zero. Check actual dates and submission link with the lecturer.
+Sesuai halaman 14–16 dan 20 PDF tugas, buat tag atau rilis GitHub `v1.0` sebelum tenggat. Kumpulkan URL repositori, laporan teknis PDF maksimal 10 halaman, presentasi PDF 10–15 slide, tautan video demo berdurasi 5–7 menit di YouTube (tidak tercantum) atau Google Drive, dan lembar kontribusi yang memuat peran serta persentase dan telah ditandatangani. Satu perwakilan mengumpulkan sesuai arahan dosen. Gunakan `MLOPS_Kel<XX>_<JudulSingkat>_<Jenis>.pdf` sebagai pola nama PDF. Denda keterlambatan adalah 10 poin per hari hingga 3 hari, lalu nilai menjadi nol. Konfirmasikan tanggal dan tautan pengumpulan kepada dosen.

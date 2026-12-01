@@ -1,34 +1,34 @@
-# Architecture
+# Arsitektur
 
-Proposed contract-first monorepo. See [CONTRACTS](CONTRACTS.md) before implementing a handoff and [DECISIONS](DECISIONS.md) for approval status.
+Usulannya adalah satu repositori yang pengembangannya diawali dengan penetapan kontrak antarkomponen. Baca [kontrak antarkomponen](CONTRACTS.md) sebelum mengerjakan serah terima dan lihat [catatan keputusan](DECISIONS.md) untuk status persetujuan.
 
 ```mermaid
 flowchart LR
-    A["UCI hour.csv / DVC"] --> B["Validate and split"]
-    B --> C["Train and tune / MLflow"]
-    C --> D["Registry: champion and challenger"]
+    A["UCI hour.csv / DVC"] --> B["Validasi dan pembagian data"]
+    B --> C["Pelatihan dan penyetelan / MLflow"]
+    C --> D["Registri model champion dan challenger"]
     D --> E["FastAPI / Docker Compose"]
-    E --> F["Prediction logs"]
-    B --> G["Reserved replay data"]
-    F --> H["Drift and performance reports"]
+    E --> F["Log prediksi"]
+    B --> G["Data khusus untuk pemutaran ulang"]
+    F --> H["Laporan drift dan kinerja"]
     G --> H
-    H -->|"Trigger and labels ready"| I["Retrain from released labels"]
-    I --> J["Evaluate challenger on shared gate"]
-    J -->|"Pass only"| D
+    H -->|"Pemicu aktif dan label tersedia"| I["Pelatihan ulang dengan label yang telah tersedia"]
+    I --> J["Evaluasi challenger dengan kriteria bersama"]
+    J -->|"Jika memenuhi kriteria"| D
 ```
 
-| Path | Responsibility |
+| Jalur | Tanggung jawab |
 | --- | --- |
-| `data/` | Raw DVC pointer, dataset provenance, versioned replay and split references |
-| `src/data/`, `src/features/` | Validate, split, and transform through a shared fitted pipeline |
-| `src/models/` | Baselines, training, tuning, evaluation, and model registry |
-| `api/` | FastAPI endpoints, Pydantic schemas, champion resolution, prediction log |
-| `src/monitoring/` | Replay, reports, trigger, retraining and promotion orchestration |
-| `reports/` | Generated drift, performance, and v1/v2 evidence |
-| `tests/`, `.github/` | Unit, model, API and integration tests, CI and contribution templates |
-| `dashboard/` | Existing optional UI space; defer implementation |
-| `docs/` | Assessment, project contracts, planning, and evidence pointers |
+| `data/` | Penunjuk DVC untuk data mentah, asal-usul dataset, serta rujukan berversi untuk pemutaran ulang dan pembagian data |
+| `src/data/`, `src/features/` | Memvalidasi dan membagi data serta menjalankan transformasi dengan pipeline bersama yang telah dilatih |
+| `src/models/` | Model pembanding, pelatihan, penyetelan, evaluasi, dan registri model |
+| `api/` | Endpoint FastAPI, skema Pydantic, pemuatan model lewat alias `champion`, dan log prediksi |
+| `src/monitoring/` | Pemutaran ulang, laporan, pemicu, serta pengaturan alur pelatihan ulang dan promosi |
+| `reports/` | Laporan drift, laporan kinerja, dan bukti perbandingan v1/v2 |
+| `tests/`, `.github/` | Pengujian unit, model, API, dan integrasi, serta CI dan templat kontribusi |
+| `dashboard/` | Ruang untuk antarmuka opsional yang pengerjaannya ditunda |
+| `docs/` | Rubrik penilaian, kontrak proyek, rencana, dan rujukan bukti |
 
-Start with Python, pandas, scikit-learn, Optuna, DVC, MLflow, FastAPI/Pydantic, Docker Compose, GitHub Actions, and pytest/Ruff. Use explicit schema checks and a statistical report as permitted by the assignment. The proposed first model comparison uses a historical-median baseline, ridge regression, and histogram gradient boosting within scikit-learn. Benchmark the candidates on CPU before extending the stack.
+Mulai dengan Python, pandas, scikit-learn, Optuna, DVC, MLflow, FastAPI/Pydantic, Docker Compose, GitHub Actions, serta pytest/Ruff. Gunakan pemeriksaan skema yang eksplisit dan laporan statistik sesuai ketentuan tugas. Perbandingan awal yang diusulkan mencakup model pembanding median historis, regresi ridge, dan gradient boosting berbasis histogram dari scikit-learn. Ukur kinerja dan waktu eksekusi kandidat di CPU sebelum menambah perangkat lunak.
 
-Use one local MLflow service with persistent SQLite and local artifacts, subject to version and restart tests. The model artifact owns fitted preprocessing. Use a single replay command to generate reports and conditionally run training and the promotion gate. Persist the result by batch and evaluated model versions so a repeat invocation can report the existing decision. Stage the same data, images, and model artifacts for offline rehearsal.
+Gunakan satu layanan MLflow lokal dengan penyimpanan SQLite persisten dan artefak lokal setelah memeriksa kompatibilitas versi dan perilaku saat layanan dimulai ulang. Simpan prapemrosesan yang telah dilatih bersama model. Gunakan satu perintah pemutaran ulang untuk membuat laporan dan menjalankan pelatihan serta evaluasi promosi jika prasyarat terpenuhi. Simpan hasil berdasarkan batch dan versi model yang dievaluasi agar eksekusi ulang dapat menampilkan keputusan yang sama. Siapkan data, image Docker, dan artefak model yang sama untuk latihan luring.
