@@ -1,19 +1,19 @@
-# Project Status
+# Status Proyek
 
-## Verified on 2026-12-01
+## Terverifikasi pada 1 Desember 2026
 
-- The assignment PDF is present. [RUBRIC](RUBRIC.md) maps its mandatory K1–K7 and submission criteria to required evidence.
-- The project has a documentation scaffold and contribution templates.
-- The original UCI archive is present. ZIP integrity, hourly keys, and label arithmetic passed initial checks. DVC versioning, the split manifest, and implementation evidence for K1–K7 are pending. See [dataset provenance](../data/README.md).
+- PDF tugas tersedia. [Rubrik tugas](RUBRIC.md) memetakan K1–K7 dan kriteria pengumpulan ke bukti yang diperlukan.
+- Struktur dokumentasi proyek dan templat kontribusi tersedia.
+- Arsip asli UCI tersedia. Pemeriksaan awal terhadap integritas ZIP, keunikan kunci per jam, dan penjumlahan label telah lulus. Pelacakan versi DVC, manifes pembagian data, dan bukti implementasi K1–K7 masih menunggu pengerjaan. Lihat [asal-usul dataset](../data/README.md).
 
-## Open decisions
+## Keputusan terbuka
 
-| Decision | Next evidence and proposed owner |
+| Keputusan | Bukti berikutnya dan penanggung jawab yang diusulkan |
 | --- | --- |
-| Group size and unique topic | Coordinator obtains lecturer guidance on the five-person proposal versus the 3–4 student rule, then records the approved roster and topic registration. |
-| Dataset and time handling | Data Engineer reviews nominal hour gaps and window coverage, then freezes a manifest and records the DVC version. |
-| Evaluation and trigger | ML and monitoring owners approve replay and gate dates, trigger and promotion thresholds, quality fixture, and slice safeguards before experiments. |
-| Runtime and clean startup | Backend and QA owners prove the version-pinned Compose and MLflow setup on a second machine. |
-| Live demonstration | Team measures end-to-end timing, retains the actual trigger and promotion outcomes, and records a backup run. |
+| Ukuran kelompok dan topik unik | Koordinator meminta arahan dosen tentang usulan lima orang dibandingkan ketentuan 3–4 mahasiswa. Setelah itu, catat daftar anggota yang disetujui dan pendaftaran topik. |
+| Dataset dan penanganan waktu | Penanggung jawab data meninjau jam kalender tanpa observasi dan cakupan setiap periode, lalu menetapkan manifes dan mencatat versi DVC. |
+| Evaluasi dan pemicu | Penanggung jawab ML dan pemantauan menyetujui tanggal pemutaran ulang dan evaluasi promosi, ambang pemicu dan promosi, data uji kualitas, serta batas kinerja per segmen sebelum eksperimen. |
+| Lingkungan eksekusi dan penyiapan dari awal | Penanggung jawab backend dan QA membuktikan penyiapan Compose dan MLflow dengan versi yang telah ditetapkan di komputer kedua. |
+| Demo langsung | Tim mengukur durasi seluruh alur, menyimpan hasil pemicu dan promosi yang sebenarnya, serta membuat rekaman cadangan. |
 
-Use [ROADMAP](ROADMAP.md) for the next implementation sequence. At each handoff record the date, owner, rubric ID, exact check and result, evidence link or artifact ID, and unresolved dependency.
+Lihat [tahapan pengerjaan](ROADMAP.md) untuk urutan implementasi selanjutnya. Pada setiap serah terima, catat tanggal, penanggung jawab, ID rubrik, pemeriksaan yang dilakukan dan hasilnya, tautan bukti atau ID artefak, serta dependensi yang belum selesai.

@@ -1,16 +1,16 @@
 ---
-name: BikeFlow implementation
-about: Assign a rubric item with a testable handoff
+name: Implementasi BikeFlow
+about: Tetapkan butir rubrik dengan hasil serah terima yang dapat diuji
 ---
 
-## Outcome and owner
+## Hasil dan penanggung jawab
 
-Rubric ID, assigned owner, and feature branch.
+Cantumkan ID rubrik, penanggung jawab, dan cabang pengerjaan.
 
-## Scope and contracts
+## Ruang lingkup dan kontrak
 
-Relevant paths, dependencies, shared interfaces affected, and affected owners.
+Cantumkan jalur berkas, dependensi, antarmuka bersama yang terdampak, serta penanggung jawabnya.
 
-## Acceptance evidence
+## Bukti penerimaan
 
-Checks, fixtures or artifacts expected. Link the plan if the issue spans owners or changes a contract.
+Sebutkan pemeriksaan, data uji, atau artefak yang diharapkan. Tautkan rencana jika pekerjaan melibatkan beberapa penanggung jawab atau mengubah kontrak.

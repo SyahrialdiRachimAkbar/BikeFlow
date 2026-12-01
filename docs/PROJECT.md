@@ -1,21 +1,21 @@
-# BikeFlow Project Specification
+# Spesifikasi Proyek BikeFlow
 
-## Project title
+## Judul proyek
 
 Implementasi Pipeline MLOps End-to-End untuk Prediksi Permintaan Sepeda Sewaan dengan Deteksi Data Drift dan Pelatihan Ulang Model Otomatis.
 
-## Objective and user
+## Tujuan dan pengguna
 
-Build a reproducible hourly rental demand forecasting lifecycle. Proposed user: a bike-share operations planner who needs system-wide hourly demand estimates for staffing and availability planning. The dataset has no station-level targets.
+Bangun alur prediksi permintaan penyewaan sepeda per jam yang dapat direproduksi. Pengguna yang diusulkan adalah perencana operasional layanan berbagi sepeda yang memerlukan estimasi permintaan per jam untuk seluruh sistem guna merencanakan jumlah petugas dan ketersediaan sepeda. Dataset hanya menyediakan target untuk seluruh sistem.
 
-## Dataset and target
+## Dataset dan target
 
-Use `hour.csv` from UCI Bike Sharing, Hadi Fanaee-T (2013), CC BY 4.0. Its Capital Bikeshare observations cover 2011–2012. Predict `cnt`, total rentals in the hour. The downloaded hourly file contains 17,379 observations. The archive checksum and catalog count discrepancy are recorded with the [dataset provenance](../data/README.md). DVC versioning is pending.
+Gunakan `hour.csv` dari UCI Bike Sharing, Hadi Fanaee-T (2013), dengan lisensi CC BY 4.0. Observasi Capital Bikeshare mencakup 2011–2012. Prediksi `cnt`, yaitu jumlah total penyewaan dalam satu jam. Berkas per jam yang diunduh berisi 17.379 observasi. Checksum arsip dan selisih jumlah observasi dengan katalog tercatat di [asal-usul dataset](../data/README.md). Pelacakan versi dengan DVC masih menunggu pengerjaan.
 
-## Evaluation and operating constraints
+## Evaluasi dan batasan operasional
 
-Propose MAE as the primary metric and RMSE and WAPE as secondary metrics. See [CONTRACTS](CONTRACTS.md) for split, replay, and evaluation rules. Reserve chronological historical observations for simulated production. Keep training CPU-compatible and verify the assignment's under-15-minute retraining constraint. A sub-60-second rehearsal target is a local goal subject to benchmarking. Stage images, dependencies, data, and artifacts before an offline core demo. The GitHub CI proof is a separate demo step.
+Usulkan MAE sebagai metrik utama, dengan RMSE dan WAPE sebagai metrik sekunder. Lihat [kontrak antarkomponen](CONTRACTS.md) untuk aturan pembagian data, pemutaran ulang, dan evaluasi. Sisihkan observasi historis secara kronologis untuk simulasi produksi. Pastikan pelatihan bisa berjalan di CPU dan verifikasi ketentuan tugas bahwa pelatihan ulang selesai dalam waktu kurang dari 15 menit. Target latihan di bawah 60 detik masih perlu dibuktikan lewat pengukuran. Siapkan image Docker, dependensi, data, dan artefak sebelum menjalankan demo utama secara luring. Bukti CI GitHub ditampilkan pada langkah demo tersendiri.
 
-## Scope
+## Ruang lingkup
 
-The mandatory lifecycle and permissible tools are in [RUBRIC](RUBRIC.md). Bonus work starts after the core lifecycle can be demonstrated with reproducible evidence.
+[Rubrik tugas](RUBRIC.md) menjelaskan alur wajib dan perangkat yang diperbolehkan. Mulai pekerjaan bonus setelah alur utama bisa didemonstrasikan dengan bukti yang dapat direproduksi.

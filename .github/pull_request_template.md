@@ -1,11 +1,11 @@
-## Change and rubric coverage
+## Perubahan dan cakupan rubrik
 
-Link the issue, name the rubric item, and state the behavior change and affected contracts.
+Tautkan isu, sebutkan butir rubrik, serta uraikan perubahan perilaku dan kontrak yang terdampak.
 
-## Evidence
+## Bukti
 
-List the actual checks run and outcomes. Link relevant CI, run IDs, versioned data, or reports. Note any skipped checks and why.
+Catat pemeriksaan yang dijalankan beserta hasilnya. Tautkan hasil CI, ID eksekusi, data berversi, atau laporan yang relevan. Sebutkan pemeriksaan yang dilewati beserta alasannya.
 
-## Review
+## Peninjauan
 
-Identify affected owners, remaining risks or rollback needs, and related attribution entries. Request a human reviewer.
+Sebutkan penanggung jawab yang terdampak, risiko yang tersisa atau kebutuhan pemulihan, serta catatan atribusi yang berkaitan. Minta anggota tim untuk meninjau perubahan.

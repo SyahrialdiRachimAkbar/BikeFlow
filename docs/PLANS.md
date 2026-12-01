@@ -1,7 +1,7 @@
-# Planning Procedure
+# Prosedur Perencanaan
 
-Use a plan for shared contract changes, split or model-selection changes, registry promotion, or work spanning owners and milestones. Keep small local changes in their issue.
+Susun rencana untuk perubahan kontrak bersama, pembagian data atau pemilihan model, promosi di registri, dan pekerjaan yang melibatkan beberapa penanggung jawab atau tahap. Catat perubahan kecil di isu masing-masing.
 
-Create a short plan in `docs/plans/` linked to an issue. Include rubric IDs, outcome and acceptance evidence, owners, paths and contracts, planned sequence, verification commands, dependencies, and rollback for stateful changes. Mark decisions as proposed until approved and link their entry in [DECISIONS](DECISIONS.md).
+Buat rencana singkat di `docs/plans/` dan tautkan ke isu. Cantumkan ID rubrik, hasil dan bukti penerimaan, penanggung jawab, jalur berkas dan kontrak, urutan pengerjaan, perintah verifikasi, dependensi, serta prosedur pemulihan untuk perubahan yang memengaruhi keadaan sistem. Tandai keputusan sebagai usulan hingga disetujui dan tautkan entri yang sesuai di [catatan keputusan](DECISIONS.md).
 
-Update the plan when a dependency, contract, or assumption changes. Record actual evidence and unresolved work in [STATE](STATE.md) when handing off.
+Perbarui rencana jika dependensi, kontrak, atau asumsi berubah. Saat serah terima, catat bukti yang sudah diperoleh dan pekerjaan yang masih terbuka di [status proyek](STATE.md).

@@ -1,15 +1,15 @@
-# Team and Ownership
+# Tim dan Pembagian Tanggung Jawab
 
-The assignment allows 3–4 students (PDF p. 4). Five roles are proposed. Lecturer approval or a revised membership plan is pending. The technical work may proceed. Member names, NIMs and assignments are unconfirmed.
+Tugas mengizinkan kelompok yang terdiri dari 3–4 mahasiswa (PDF hlm. 4). Ada lima peran yang diusulkan. Tim masih menunggu persetujuan dosen atau penyesuaian susunan anggota. Pekerjaan teknis dapat berjalan. Nama, NIM, dan penugasan anggota masih menunggu konfirmasi.
 
-| Proposed role | Primary paths and rubric | Handoff and downstream owners |
+| Peran yang diusulkan | Jalur utama dan rubrik | Hasil serah terima dan penerima |
 | --- | --- | --- |
-| Data Engineer | `data/`, `dvc.yaml`, `src/data/` · M1, K1 | Versioned dataset, validation, and split/replay manifest to ML and MLOps |
-| ML Engineer | `src/features/`, `src/models/`, `MODEL_CARD.md` · K2–K3 | Fitted pipeline, inference signature, quality metrics, run IDs, and initial champion to Backend and MLOps |
-| MLOps Engineer | `src/monitoring/`, `reports/` · K6–K7 | Consume released labels and Backend logs. Deliver replay, trigger, paired evaluation, and alias decision to Backend and QA |
-| Backend Engineer | `api/`, `Dockerfile`, Compose · K4 | Agree API schema with ML. Provide prediction logs to MLOps and clean startup to QA |
-| DevOps and QA Engineer | `tests/`, `.github/`, integration setup in README · K5 | Agree fixtures with component owners. Deliver lint, test, build, integration, and clean-start evidence to all owners |
+| Perekayasa data | `data/`, `dvc.yaml`, `src/data/` · M1, K1 | Serahkan dataset berversi, validasi, dan manifes pembagian dan pemutaran ulang kepada tim ML dan MLOps. |
+| Perekayasa ML | `src/features/`, `src/models/`, `MODEL_CARD.md` · K2–K3 | Serahkan pipeline terlatih, spesifikasi masukan inferensi, metrik kualitas, ID eksekusi, dan `champion` awal kepada tim backend dan MLOps. |
+| Perekayasa MLOps | `src/monitoring/`, `reports/` · K6–K7 | Gunakan label yang telah tersedia dan log backend. Serahkan pemutaran ulang, pemicu, evaluasi berpasangan, dan keputusan alias kepada tim backend dan QA. |
+| Perekayasa backend | `api/`, `Dockerfile`, Compose · K4 | Sepakati skema API dengan tim ML. Sediakan log prediksi untuk MLOps dan langkah penyiapan dari awal untuk QA. |
+| Perekayasa DevOps dan QA | `tests/`, `.github/`, penyiapan integrasi di README · K5 | Sepakati data uji dengan penanggung jawab komponen. Serahkan bukti lint, pengujian, build, integrasi, dan penyiapan dari awal kepada semua penanggung jawab. |
 
-All members share documentation, testing, reviews, integration, and presentation. Assign issues in GitHub and use individual feature branches. Review contract changes with affected owners. Require green CI and a human reviewer before merging. Keep focused commits and review records as evidence; record actual individual work in the signed contribution sheet. Read [RUBRIC](RUBRIC.md) for the contribution factor.
+Semua anggota berbagi tanggung jawab atas dokumentasi, pengujian, peninjauan, integrasi, dan presentasi. Tetapkan penanggung jawab melalui isu GitHub dan gunakan cabang fitur masing-masing. Tinjau perubahan kontrak dengan pemilik komponen yang terdampak. Penggabungan memerlukan CI yang lulus dan peninjauan oleh manusia. Buat commit dengan cakupan yang jelas, simpan catatan peninjauan, dan catat pekerjaan setiap anggota di lembar kontribusi yang ditandatangani. Lihat [rubrik tugas](RUBRIC.md) untuk faktor kontribusi.
 
-At M1 choose a coordinator from the approved roster to own lecturer confirmation, topic registration, and submissions. Assign speakers and operators before M3. If membership is capped at four, combine technical ownership only after the team agrees on the revised workload.
+Pada M1, pilih koordinator dari anggota yang disetujui untuk berkomunikasi dengan dosen, mendaftarkan topik, dan mengurus pengumpulan. Tetapkan pembicara dan operator sebelum M3. Jika kelompok dibatasi empat orang, gabungkan tanggung jawab teknis setelah tim menyepakati pembagian beban yang baru.
