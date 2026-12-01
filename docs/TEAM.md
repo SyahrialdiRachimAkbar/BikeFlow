@@ -1,6 +1,6 @@
 # Tim dan Pembagian Tanggung Jawab
 
-Tugas mengizinkan kelompok yang terdiri dari 3–4 mahasiswa (PDF hlm. 4). Ada lima peran yang diusulkan. Tim masih menunggu persetujuan dosen atau penyesuaian susunan anggota. Pekerjaan teknis dapat berjalan. Nama, NIM, dan penugasan anggota masih menunggu konfirmasi.
+Ketentuan umum tugas menetapkan 3–4 mahasiswa per kelompok (PDF hlm. 4). Menurut konfirmasi tim, dosen menyetujui kelompok BikeFlow yang beranggotakan lima mahasiswa. Ada lima peran yang diusulkan. Pembagian tanggung jawab setiap anggota masih menunggu konfirmasi.
 
 | Peran yang diusulkan | Jalur utama dan rubrik | Hasil serah terima dan penerima |
 | --- | --- | --- |
@@ -12,4 +12,4 @@ Tugas mengizinkan kelompok yang terdiri dari 3–4 mahasiswa (PDF hlm. 4). Ada l
 
 Semua anggota berbagi tanggung jawab atas dokumentasi, pengujian, peninjauan, integrasi, dan presentasi. Tetapkan penanggung jawab melalui isu GitHub dan gunakan cabang fitur masing-masing. Tinjau perubahan kontrak dengan pemilik komponen yang terdampak. Penggabungan memerlukan CI yang lulus dan peninjauan oleh manusia. Buat commit dengan cakupan yang jelas, simpan catatan peninjauan, dan catat pekerjaan setiap anggota di lembar kontribusi yang ditandatangani. Lihat [rubrik tugas](RUBRIC.md) untuk faktor kontribusi.
 
-Pada M1, pilih koordinator dari anggota yang disetujui untuk berkomunikasi dengan dosen, mendaftarkan topik, dan mengurus pengumpulan. Tetapkan pembicara dan operator sebelum M3. Jika kelompok dibatasi empat orang, gabungkan tanggung jawab teknis setelah tim menyepakati pembagian beban yang baru.
+Pada M1, pilih koordinator dari anggota yang disetujui untuk berkomunikasi dengan dosen, mendaftarkan topik, dan mengurus pengumpulan. Tetapkan pembicara dan operator sebelum M3.

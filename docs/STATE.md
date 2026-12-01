@@ -5,12 +5,13 @@
 - PDF tugas tersedia. [Rubrik tugas](RUBRIC.md) memetakan K1–K7 dan kriteria pengumpulan ke bukti yang diperlukan.
 - Struktur dokumentasi proyek dan templat kontribusi tersedia.
 - Arsip asli UCI tersedia. Pemeriksaan awal terhadap integritas ZIP, keunikan kunci per jam, dan penjumlahan label telah lulus. Pelacakan versi DVC, manifes pembagian data, dan bukti implementasi K1–K7 masih menunggu pengerjaan. Lihat [asal-usul dataset](../data/README.md).
+- Tim melaporkan bahwa dosen menyetujui lima mahasiswa untuk kelompok BikeFlow. Lihat [pembagian tanggung jawab](TEAM.md).
 
 ## Keputusan terbuka
 
 | Keputusan | Bukti berikutnya dan penanggung jawab yang diusulkan |
 | --- | --- |
-| Ukuran kelompok dan topik unik | Koordinator meminta arahan dosen tentang usulan lima orang dibandingkan ketentuan 3–4 mahasiswa. Setelah itu, catat daftar anggota yang disetujui dan pendaftaran topik. |
+| Pendaftaran topik unik | Koordinator mengonfirmasi ketersediaan topik dan mencatat pendaftarannya pada M1. |
 | Dataset dan penanganan waktu | Penanggung jawab data meninjau jam kalender tanpa observasi dan cakupan setiap periode, lalu menetapkan manifes dan mencatat versi DVC. |
 | Evaluasi dan pemicu | Penanggung jawab ML dan pemantauan menyetujui tanggal pemutaran ulang dan evaluasi promosi, ambang pemicu dan promosi, data uji kualitas, serta batas kinerja per segmen sebelum eksperimen. |
 | Lingkungan eksekusi dan penyiapan dari awal | Penanggung jawab backend dan QA membuktikan penyiapan Compose dan MLflow dengan versi yang telah ditetapkan di komputer kedua. |
