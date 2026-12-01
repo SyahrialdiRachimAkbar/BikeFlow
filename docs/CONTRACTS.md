@@ -1,0 +1,25 @@
+# Shared Contracts
+
+Status: proposed v0 for owner review. Freeze and version interfaces before dependent changes. Record acceptance and changes in [DECISIONS](DECISIONS.md).
+
+## Data and time
+
+- Use `dteday` plus `hr` as the local calendar hour and stable observation key. Document the timezone handling and the source's ability to represent DST before mapping to absolute time. Reject duplicate keys and validate types, category ranges, nulls and nonnegative integer labels. Report missing hours without synthesizing labels.
+- `cnt` is the label. Exclude `cnt`, `casual`, `registered`, and the row index `instant` from predictors. Start with calendar features available before the target hour. Use weather only after documenting what forecast data would have been available to the caller. Historical observed weather does not establish that availability.
+- Proposed half-open intervals on local calendar dates use 2012-01-01, 2012-04-01, 2012-07-01, and 2012-10-01 as successive boundaries between initial train, validation, replay, promotion evaluation, and final test. Check coverage and row counts, then freeze dates, source checksum/DVC version, and seed before experiments. Fit preprocessing within each training fold. Run chronological folds inside the initial training window, log tuning trials as nested tracking runs, and use the separate validation window for model selection.
+- The split manifest records the dataset hash and DVC version, local time convention, start and exclusive end of each window, row counts, and seed. The replay input and label manifests share a batch ID and record the availability cutoff.
+- Predict each replay row before releasing its label. Retraining may consume earlier development data and released labeled replay rows available at the simulated retraining cutoff. Freeze the challenger before revealing gate labels. Score each model pair on the same held-out rows once, and use a new independent gate window for a revised candidate. Seal the final test until the lifecycle and selected model version are frozen. Keep the CI quality fixture in development data.
+
+## Model and evaluation
+
+- Log Git SHA, data/split/config versions, seed, parameters, train/validation metrics and plots for each run. Store fitted preprocessing with the estimator, plus input schema version/signature and run provenance.
+- MAE and RMSE use hourly rental counts. WAPE is sum absolute errors divided by sum actual counts; report it as undefined if that denominator is zero. Require paired predictions on identical ordered rows for v1/v2 and compare sample counts.
+- Register the initial serving model as `champion` and the retrained candidate as `challenger`. Evaluate immutable version IDs. Serialize promotion in the local workflow and recheck the champion version before replacing its alias. On failure keep the serving champion. Record evaluated IDs, data version, metrics, decision, and reason. A repeated replay of the same batch and model pair should reuse its recorded decision.
+- Candidate proposal for lecturer/team review before experiments: require at least 5% lower paired MAE than v1 on the separate promotion window, passing quality/API checks, and pre-agreed slice safeguards. If v1 MAE is zero, relative improvement is undefined and this gate cannot pass. Proposed numeric thresholds and the choice of safeguards remain open until approval.
+
+## Serving and monitoring
+
+- Proposed v0 request: `date` (ISO 8601 calendar date), `hour` (integer 0–23), `holiday` (boolean supplied from a known calendar). Derive weekday and month consistently. Reject missing, unknown and out-of-domain fields. Document exact valid inputs in OpenAPI and match the signature.
+- `GET /health` returns `status` and `model_version` (200 when ready, 503 with a null version when no usable model is loaded). `POST /predict` returns `prediction` as a finite nonnegative count estimate along with `model_version` and `request_id`. Invalid input returns 422. Load via `models:/<name>@champion`. A documented restart can activate a changed alias.
+- Prediction logs include request ID, target hour, UTC request timestamp, input, prediction, and exact model version. For monitoring, select one v1 prediction per target hour in the replay batch, validate uniqueness and match coverage, and report unmatched rows. Join separately released labels by target-hour key. Keep future labels outside the inference path.
+- Drift compares training and replay feature distributions using a declared method, sample size, and threshold. For calendar inputs, account for expected differences in hour and weekday composition, and document seasonal changes. Report labeled performance on matched rows with a stated reference window and coverage. Drift alone measures a change in inputs. Record metric, threshold, model version, decision, and batch ID. Freeze trigger rules and minimum coverage before inspecting replay results. An eligible trigger starts retraining automatically once sufficient labels are released. Record insufficient coverage and keep the active model.
