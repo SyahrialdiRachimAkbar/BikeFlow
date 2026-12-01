@@ -20,7 +20,7 @@ Jumlah penyewaan berubah menurut jam, hari, dan musim. BikeFlow memprediksi juml
 
 ## 3. Dataset dan simulasi produksi
 
-Gunakan `hour.csv` dari dataset UCI Bike Sharing karya Hadi Fanaee-T (2013), berlisensi CC BY 4.0. Berkas yang diunduh berisi **17.379 observasi per jam** dari Capital Bikeshare pada 2011–2012. Target `cnt` adalah jumlah total penyewaan per jam. Fitur awal berasal dari kalender yang sudah diketahui sebelum jam target. Kolom `casual` dan `registered` dikeluarkan karena jumlah keduanya sama dengan target. [Sumber dataset dan lisensi](https://doi.org/10.24432/C5W894)
+Gunakan `hour.csv` dari dataset UCI Bike Sharing karya Hadi Fanaee-T (2013), berlisensi CC BY 4.0. Berkas yang diunduh berisi **17.379 observasi per jam** dari Capital Bikeshare pada 2011–2012. Target `cnt` adalah jumlah total penyewaan per jam. Fitur awal berasal dari kalender yang sudah diketahui sebelum jam target. Kolom `casual` dan `registered` dikeluarkan karena jumlah keduanya sama dengan target. [Sumber dataset dan lisensi](https://doi.org/10.24432/C5W894) · [EDA Minggu 13](EDA_M1.md)
 
 Usulan pembagian kronologis menggunakan data 2011 untuk pelatihan awal, Januari–Maret 2012 untuk validasi, April–Juni untuk pemutaran ulang, Juli–September untuk evaluasi promosi, dan Oktober–Desember untuk pengujian akhir. Putar ulang data April–Juni secara bertahap sebagai batch produksi simulasi. Buat prediksi sebelum label batch tersedia. Setelah label tersedia, ukur kinerja dan jalankan pelatihan ulang bila kriteria pemicu terpenuhi. Demo menggunakan arsip lokal, sehingga dapat berjalan tanpa API data eksternal. Simpan data uji akhir secara terpisah hingga pemilihan dan promosi model selesai.
 
