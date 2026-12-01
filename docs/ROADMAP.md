@@ -8,7 +8,7 @@
 
 ## Urutan implementasi awal
 
-1. Konfirmasi ukuran tim yang disetujui, topik, dan pembagian tugas, lalu tentukan repositori GitHub bersama. Buka isu untuk peninjauan kontrak dan verifikasi hash dataset, jumlah baris, serta cakupan kronologis sebelum menetapkan batas pembagian data K1.
+1. Konfirmasi topik dan pembagian tugas, lalu tentukan repositori GitHub bersama. Buka isu untuk peninjauan kontrak dan verifikasi hash dataset, jumlah baris, serta cakupan kronologis sebelum menetapkan batas pembagian data K1.
 2. Setelah serah terima disepakati, buat model pembanding dan pelacakannya, tambahkan skema API serta data uji pengembangan, dan siapkan pemeriksaan lint, pengujian, dan build di CI. Penanggung jawab dapat mengerjakan bagian masing-masing secara paralel.
 3. Integrasikan `champion` yang telah dilatih dan buktikan bahwa Compose dapat berjalan dari awal. Tambahkan pemutaran ulang, laporan, dan pelatihan ulang berdasarkan kriteria. Lakukan latihan demo sebelum mengambil fitur bonus.
 
