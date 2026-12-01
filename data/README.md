@@ -6,6 +6,6 @@
 - Data mencakup 1 Januari 2011 pukul 00.00 sampai 31 Desember 2012 pukul 23.00. Ada 165 jam kalender tanpa observasi. Setiap kombinasi tanggal dan jam pada data bersifat unik.
 - Katalog UCI mencantumkan 17.389 observasi. Jumlah 17.379 dihitung dari CSV per jam di dalam arsip.
 
-Arsip sumber dipertahankan sebagaimana diterbitkan. Pelacakan DVC dan penetapan manifes pembagian data masih menunggu pengerjaan.
+Arsip sumber dipertahankan sebagaimana diterbitkan. [EDA Minggu 13](../reports/EDA_M1.md) mendokumentasikan hasil pemeriksaan awal dan pola penyewaan pada data 2011. Pelacakan DVC dan penetapan manifes pembagian data dijadwalkan pada Minggu 14.
 
 Fanaee-T, H. (2013). Bike Sharing [Dataset]. UCI Machine Learning Repository. [Katalog dataset](https://archive.ics.uci.edu/dataset/275/bike+sharing+dataset) · [DOI](https://doi.org/10.24432/C5W894) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)

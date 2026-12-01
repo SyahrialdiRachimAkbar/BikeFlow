@@ -6,6 +6,7 @@
 - Struktur dokumentasi proyek dan templat kontribusi tersedia.
 - Arsip asli UCI tersedia. Pemeriksaan awal terhadap integritas ZIP, keunikan kunci per jam, dan penjumlahan label telah lulus. Pelacakan versi DVC, manifes pembagian data, dan bukti implementasi K1–K7 masih menunggu pengerjaan. Lihat [asal-usul dataset](../data/README.md).
 - Tim melaporkan bahwa dosen menyetujui lima mahasiswa untuk kelompok BikeFlow. Lihat [pembagian tanggung jawab](TEAM.md).
+- Aldi menyiapkan bukti Minggu 13 berupa [arsip dan asal-usul dataset](../data/README.md), [EDA data 2011](../reports/EDA_M1.md), dan [proposal M1](../reports/PROPOSAL_M1.md).
 
 ## Keputusan terbuka
 
